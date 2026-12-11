@@ -1,7 +1,7 @@
 # Licht und Gesundheit
 ## Planungsbeispiel einer Pflegewohngemeinschaft
 
-**Christina Königl · Hochschule Rosenheim · Fakultät Innenarchitektur · 2016**
+**Christina Königl · Technische Hochschule Rosenheim · Fakultät Innenarchitektur · 2016**
 
 Wie verändern Böden, Möbel und Wandfarben das Licht, das am Auge ankommt? Christina Königl untersuchte diese Frage in einem Raummodell und nutzte die Ergebnisse für die Licht- und Farbplanung einer Pflegewohngemeinschaft. Diese Sammlung verbindet ihre Bachelorthesis mit der vorausgehenden Studienarbeit *Licht am Modell*.
 
@@ -33,11 +33,13 @@ Die Bachelorthesis verweist unter Quelle [45] auf die Studienarbeit. Im Anhang s
 
 ## Zitieren und nachnutzen
 
-Königl, Christina (2016). *Licht und Gesundheit. Planungsbeispiel einer Pflegewohngemeinschaft*. Bachelorthesis, Hochschule Rosenheim, Fakultät Innenarchitektur. Erstprüfer Prof. Mathias Wambsganß, Zweitprüferin Prof. Ulrike Förschler.
+Königl, Christina (2016). *Licht und Gesundheit. Planungsbeispiel einer Pflegewohngemeinschaft*. Bachelorthesis, Technische Hochschule Rosenheim, Fakultät Innenarchitektur. Erstprüfer Prof. Mathias Wambsganß, Zweitprüferin Prof. Ulrike Förschler.
 
 Für die Farbversuche bitte auch die Studienarbeit zitieren.
 
-Königl, Christina (2016). *Veränderung des Lichtspektrums durch farbige Oberflächen*. Prüfungsstudienarbeit Licht am Modell, Wintersemester 2015/16, Hochschule Rosenheim, Fakultät Innenarchitektur.
+Königl, Christina (2016). *Veränderung des Lichtspektrums durch farbige Oberflächen*. Prüfungsstudienarbeit Licht am Modell, Wintersemester 2015/16, Technische Hochschule Rosenheim, Fakultät Innenarchitektur.
+
+Die Zitierangaben verwenden den heutigen Hochschulnamen. Die Arbeiten von 2016 entstanden vor der Umbenennung am 1. Oktober 2018. [Hochschulchronik](https://www.th-rosenheim.de/die-hochschule/ueber-uns/100-jahre-technische-hochschule-rosenheim/die-geschichte-der-th-rosenheim-im-ueberblick)
 
 Bei einzelnen Messungen bitte auch den Proben- oder Messcode und den verwendeten Git-Stand nennen. [Maschinenlesbare Zitierangaben](CITATION.cff)
 
