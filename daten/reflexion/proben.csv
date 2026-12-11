@@ -1,0 +1,95 @@
+code,name_de,name_en,collection,group,material,brand,colour,product,article,hue,mix,R_pct,Rmel_pct
+BV01,BV01 · Vinyl · Holz schwarz,BV01 · Vinyl · black wood,ba,interior,Vinyl,Project Floors,Holz schwarz,,PW 1315,,,5.222555899973775,5.075623494468484
+BV02,BV02 · Vinyl · Holz dunkelbraun (Nussbaum),BV02 · Vinyl · dark brown wood (walnut),ba,interior,Vinyl,Project Floors,Holz dunkelbraun (Nussbaum),,PW3610,,,21.60081850868496,17.89784328614296
+BV03,BV03 · Vinyl · Holz rötlich (Kirschbaum),BV03 · Vinyl · reddish wood (cherry),ba,interior,Vinyl,Project Floors,Holz rötlich (Kirschbaum),,PW 1907,,,20.5500698343404,12.738173267615144
+BV04,BV04 · Vinyl · Holz Eiche,BV04 · Vinyl · oak,ba,interior,Vinyl,Project Floors,Holz Eiche,,PW 3025,,,39.74314348607763,28.609748184684936
+BV05,BV05 · Vinyl · Holz Buche,BV05 · Vinyl · beech,ba,interior,Vinyl,Project Floors,Holz Buche,,PW 3002,,,36.9219093522719,24.85112749066569
+BV06,BV06 · Vinyl · Holz Ahorn,BV06 · Vinyl · maple,ba,interior,Vinyl,Project Floors,Holz Ahorn,,PW 1901,,,50.55469078278316,38.36995320753396
+BV07,BV07 · Vinyl · Holz weiß,BV07 · Vinyl · white wood,ba,interior,Vinyl,Project Floors,Holz weiß,,PW 3045,,,52.6044716225865,47.98089307138251
+BV08,BV08 · Vinyl · Holz weiß,BV08 · Vinyl · white wood,ba,interior,Vinyl,Wineo,Holz weiß,Ambra: Lohas Light,DPI73212AMW,,,59.388130336069736,55.72415503552147
+BV09,BV09 · Vinyl · Holz weiß,BV09 · Vinyl · white wood,ba,interior,Vinyl,Wineo,Holz weiß,Select: Alba Oak Snow,DEI2336SE,,,58.53674886925763,56.26460643631476
+BV10,BV10 · Vinyl · Holz weiß,BV10 · Vinyl · white wood,ba,interior,Vinyl,Wineo,Holz weiß,Pureline: Monterey Snow,PLEW20021,,,55.2886847800462,51.031104053782684
+BL01,BL01 · Laminat · Holz weiß,BL01 · Laminate · white wood,ba,interior,Laminat,Haro,Holz weiß,Disano: Eiche weiß,529903,,,69.95385680620957,67.65186544652394
+BH01,BH01 · Massivholz · Holz weiß,BH01 · Solid wood · white wood,ba,interior,Massivholz,Pollmeier,Holz weiß,Baubuche Boden,Farbe 220,,,61.38050645709052,57.76210074911423
+MF01,MF01 · Furnier,MF01 · Veneer,ba,interior,Furnier,,,Ahorn matt lackiert,,,,63.73256825963654,51.3527943040494
+MF02,MF02 · Furnier,MF02 · Veneer,ba,interior,Furnier,,,Eiche matt lackiert,,,,32.667077843465506,22.420770921509664
+MF03,MF03 · Furnier,MF03 · Veneer,ba,interior,Furnier,,,Zwetschge matt lackiert,,,,14.207775979019722,9.225541483032146
+MF04,MF04 · Furnier,MF04 · Veneer,ba,interior,Furnier,,,Wenge matt lackiert,,,,9.59112485187859,7.0047023499449885
+MS01,MS01 · Spanplatte beschichtet · Holz weiß,MS01 · Coated particleboard · white wood,ba,interior,Spanplatte beschichtet,Fundermax,Holz weiß,Solana Weiß,0934 FH,,,67.94515083335104,63.0903589675811
+MS02,MS02 · Spanplatte beschichtet · Holz weiß,MS02 · Coated particleboard · white wood,ba,interior,Spanplatte beschichtet,Fundermax,Holz weiß,Canto,0814 SU,,,69.21094910535919,66.50212205468976
+WF01,WF01 · NCS 0300-N,WF01 · NCS 0300-N,ba,ncs,Farbmuster semi-matt,NCS,weiß,,0300-N,,,92.23943216485335,91.36144322204093
+WF02,WF02 · NCS 0520-Y,WF02 · NCS 0520-Y,ba,ncs,Farbmuster semi-matt,NCS,gelb,,0520-Y,,,82.69442187936603,62.27604363452283
+WF03,WF03 · NCS 0510-Y10R,WF03 · NCS 0510-Y10R,ba,ncs,Farbmuster semi-matt,NCS,gelb,,0510-Y10R,,,85.46397410367645,69.51371667357839
+WF04,WF04 · NCS 0520-Y10R,WF04 · NCS 0520-Y10R,ba,ncs,Farbmuster semi-matt,NCS,gelb,,0520-Y10R,,,82.95760278873531,60.36814737525133
+WF05,WF05 · NCS 0520-Y20R,WF05 · NCS 0520-Y20R,ba,ncs,Farbmuster semi-matt,NCS,gelb-orange,,0520-Y20R,,,79.20096794808202,56.227597711376035
+WF06,WF06 · NCS 1005-Y30R,WF06 · NCS 1005-Y30R,ba,ncs,Farbmuster semi-matt,NCS,beige,,1005-Y30R,,,72.15893314556652,63.97470483113463
+WF07,WF07 · NCS 0515-R10B,WF07 · NCS 0515-R10B,ba,ncs,Farbmuster semi-matt,NCS,rosa,,0515-R10B,,,74.38186556675257,70.40383485580126
+WF08,WF08 · NCS 0520-R10B,WF08 · NCS 0520-R10B,ba,ncs,Farbmuster semi-matt,NCS,rosa,,0520-R10B,,,68.65980590799077,62.60415647515334
+WF09,WF09 · NCS 0520-R30B,WF09 · NCS 0520-R30B,ba,ncs,Farbmuster semi-matt,NCS,rosa,,0520-R30B,,,72.1318411271632,71.45290980585233
+WF10,WF10 · NCS 0520-R60B,WF10 · NCS 0520-R60B,ba,ncs,Farbmuster semi-matt,NCS,lila,,0520-R60B,,,68.60871726662468,77.38124126924117
+WF11,WF11 · NCS 0520-R90B,WF11 · NCS 0520-R90B,ba,ncs,Farbmuster semi-matt,NCS,blau,,0520-R90B,,,67.46076954308266,80.08588747176167
+WF12,WF12 · NCS 0520-B,WF12 · NCS 0520-B,ba,ncs,Farbmuster semi-matt,NCS,blau,,0520-B,,,71.01578514016869,84.04662492428908
+WF13,WF13 · NCS 0520-B10G,WF13 · NCS 0520-B10G,ba,ncs,Farbmuster semi-matt,NCS,blau-türkis,,0520-B10G,,,69.1760909420425,81.37694654326489
+WF14,WF14 · NCS 0520-B30G,WF14 · NCS 0520-B30G,ba,ncs,Farbmuster semi-matt,NCS,blau-türkis,,0520-B30G,,,71.23869068874903,82.27593507694482
+WF15,WF15 · NCS 0520-G30Y,WF15 · NCS 0520-G30Y,ba,ncs,Farbmuster semi-matt,NCS,grün,,0520-G30Y,,,76.14978842517856,69.18720942571873
+WF16,WF16 · NCS 0520-G40Y,WF16 · NCS 0520-G40Y,ba,ncs,Farbmuster semi-matt,NCS,grün,,0520-G40Y,,,79.67350751398443,67.93459735766648
+WF17,WF17 · NCS 0520-G50Y,WF17 · NCS 0520-G50Y,ba,ncs,Farbmuster semi-matt,NCS,grün,,0520-G50Y,,,83.53276687461465,70.62988569140389
+WF18,WF18 · NCS 1005-G90Y,WF18 · NCS 1005-G90Y,ba,ncs,Farbmuster semi-matt,NCS,beige,,1005-G90Y,,,75.5077317413994,69.2746170967595
+BK01,BK01 · Kautschuk · rot-schwarz,BK01 · Rubber · red-black,ba,interior,Kautschuk,Nora,rot-schwarz,Sentica,6537,,,6.4409599453617306,5.5247303597785224
+BK02,BK02 · Kautschuk · beige,BK02 · Rubber · beige,ba,interior,Kautschuk,Nora,beige,Sentica,6504,,,67.49896703878667,58.5891395880113
+BK03,BK03 · Kautschuk · blau,BK03 · Rubber · blue,ba,interior,Kautschuk,Nora,blau,Sentica,6528,,,38.47707917951625,49.198367723955165
+BK04,BK04 · Kautschuk · lila,BK04 · Rubber · purple,ba,interior,Kautschuk,Nora,lila,Sentica,6500,,,41.277728534076566,40.1099316248941
+BK05,BK05 · Kautschuk · gelb,BK05 · Rubber · yellow,ba,interior,Kautschuk,Nora,gelb,Sentica,6512,,,65.65097708065039,41.51569448280185
+BTE01,BTE01 · Teppich · rosa,BTE01 · Carpet · pink,ba,interior,Teppich,Tretford,rosa,Interland,588,,,22.422830305888734,15.397110729322527
+BTE02,BTE02 · Teppich · lila,BTE02 · Carpet · purple,ba,interior,Teppich,Carpet Concept,lila,Uno,9207,,,23.61164082382303,25.975088577569295
+BTE03,BTE03 · Teppich · hellblau,BTE03 · Carpet · light blue,ba,interior,Teppich,Carpet Concept,hellblau,Uno,21016,,,29.769011379559817,37.20641253208953
+BTE04,BTE04 · Teppich · hellgrün,BTE04 · Carpet · light green,ba,interior,Teppich,Carpet Concept,hellgrün,Uno,3923,,,38.77862897061373,32.84432951499402
+BTE05,BTE05 · Teppich · türkis,BTE05 · Carpet · turquoise,ba,interior,Teppich,Carpet Concept,türkis,Uno,21015,,,23.41301247492857,32.87648006635772
+BTE06,BTE06 · Teppich · grün,BTE06 · Carpet · green,ba,interior,Teppich,Carpet Concept,grün,Uno,3772,,,29.108895299625598,20.53843183191151
+BTE07,BTE07 · Teppich · gelb,BTE07 · Carpet · yellow,ba,interior,Teppich,Carpet Concept,gelb,Uno,7153,,,48.57167256250864,22.005536108512462
+BTE08,BTE08 · Teppich · blau,BTE08 · Carpet · blue,ba,interior,Teppich,Carpet Concept,blau,Uno,21017,,,18.741743356702166,29.055114309320203
+BTE09,BTE09 · Teppich · türkis,BTE09 · Carpet · turquoise,ba,interior,Teppich,Carpet Concept,türkis,Uno,21014,,,14.846918844280568,25.530864546493575
+WT01,WT01 · Tapete · hellgrün,WT01 · Wallpaper · light green,ba,interior,Tapete,A.S. Creation,hellgrün,,30148-8,,,66.6020400323109,48.173106145950015
+WT02,WT02 · Tapete · grün,WT02 · Wallpaper · green,ba,interior,Tapete,A.S. Creation,grün,,95723-8,,,54.90993148292741,48.43210286328071
+WT03,WT03 · Tapete · gelb,WT03 · Wallpaper · yellow,ba,interior,Tapete,A.S. Creation,gelb,,2599-29,,,67.31411355132062,43.2815286402974
+WT04,WT04 · Tapete · gelb,WT04 · Wallpaper · yellow,ba,interior,Tapete,A.S. Creation,gelb,,1690-44,,,71.43397116331457,44.81381669376684
+WT05,WT05 · Tapete · gelb-orange,WT05 · Wallpaper · yellow-orange,ba,interior,Tapete,A.S. Creation,gelb-orange,,1291-78,,,63.34538826529892,41.44035542712079
+WT06,WT06 · Tapete · lila,WT06 · Wallpaper · purple,ba,interior,Tapete,A.S. Creation,lila,,2388-32,,,41.49203428918536,46.36517840759692
+WT07,WT07 · Tapete · hellblau,WT07 · Wallpaper · light blue,ba,interior,Tapete,A.S. Creation,hellblau,,9386-33,,,47.20196105620948,56.13472774767385
+WT08,WT08 · Tapete · blau,WT08 · Wallpaper · blue,ba,interior,Tapete,A.S. Creation,blau,,30688-4,,,31.24611657479568,36.503058183889344
+WT09,WT09 · Tapete · hellblau,WT09 · Wallpaper · light blue,ba,interior,Tapete,A.S. Creation,hellblau,,5516-89,,,49.11595798554,57.65252220536692
+WT10,WT10 · Tapete · rot,WT10 · Wallpaper · red,ba,interior,Tapete,A.S. Creation,rot,,9003-95,,,36.95803867292249,25.57163614359274
+DST01,DST01 · Stoff (Vorhang) · gelb,DST01 · Curtain fabric · yellow,ba,interior,Stoff (Vorhang),Creation Baumann,gelb,Universal IV,347,,,66.29948569375317,31.73571689190384
+DST02,DST02 · Stoff (Vorhang) · orange,DST02 · Curtain fabric · orange,ba,interior,Stoff (Vorhang),Creation Baumann,orange,Universal IV,345,,,46.65478613868782,20.07501552287315
+DST03,DST03 · Stoff (Vorhang) · rot,DST03 · Curtain fabric · red,ba,interior,Stoff (Vorhang),Creation Baumann,rot,Universal IV,343,,,19.198770188566648,7.036166357998419
+DST04,DST04 · Stoff (Vorhang) · grün,DST04 · Curtain fabric · green,ba,interior,Stoff (Vorhang),Creation Baumann,grün,Universal IV,322,,,35.77781988299642,25.222497939476124
+DST05,DST05 · Stoff (Vorhang) · blau,DST05 · Curtain fabric · blue,ba,interior,Stoff (Vorhang),Creation Baumann,blau,Universal IV,329,,,29.272130693191706,37.03970096656206
+DST06,DST06 · Stoff (Vorhang) · hellblau,DST06 · Curtain fabric · light blue,ba,interior,Stoff (Vorhang),Creation Baumann,hellblau,Universal IV,327,,,50.42683512968817,59.119642485925695
+DST07,DST07 · Stoff (Vorhang) · türkis,DST07 · Curtain fabric · turquoise,ba,interior,Stoff (Vorhang),Creation Baumann,türkis,Universal IV,326,,,30.841564731472932,36.186370640018424
+BFL01,BFL01 · Fliese · beige-muster,BFL01 · Tile · beige pattern,ba,interior,Fliese,Mosa,beige-muster,Mosa Scenes,6110 MR,,,62.972859378110535,59.125398547624464
+WFL01,WFL01 · Fliese · weiß,WFL01 · Tile · white,ba,interior,Fliese,Mosa,weiß,Mosa Colors,15010,,,77.1137222588376,74.56848171971535
+W,W · Weiß · Referenz,W · White · reference,fwpf,paint,Anstrich auf Karton,,weiß,,,W,white,,
+Y,Y · Gelb · unvermischt,Y · Yellow · undiluted,fwpf,paint,Anstrich auf Karton,,gelb,,,Y,pure,,
+Y1,Y1 · Gelb · Farbe zu Weiß 1:1,Y1 · Yellow · Colour to white 1:1,fwpf,paint,Anstrich auf Karton,,gelb,,,Y,1:1,,
+Y5,Y5 · Gelb · Farbe zu Weiß 1:5,Y5 · Yellow · Colour to white 1:5,fwpf,paint,Anstrich auf Karton,,gelb,,,Y,1:5,,
+Y10,Y10 · Gelb · Farbe zu Weiß 1:10,Y10 · Yellow · Colour to white 1:10,fwpf,paint,Anstrich auf Karton,,gelb,,,Y,1:10,,
+Y20,Y20 · Gelb · Farbe zu Weiß 1:20,Y20 · Yellow · Colour to white 1:20,fwpf,paint,Anstrich auf Karton,,gelb,,,Y,1:20,,
+Y40,Y40 · Gelb · Farbe zu Weiß 1:40,Y40 · Yellow · Colour to white 1:40,fwpf,paint,Anstrich auf Karton,,gelb,,,Y,1:40,,
+G,G · Grün · unvermischt,G · Green · undiluted,fwpf,paint,Anstrich auf Karton,,grün,,,G,pure,,
+G1,G1 · Grün · Farbe zu Weiß 1:1,G1 · Green · Colour to white 1:1,fwpf,paint,Anstrich auf Karton,,grün,,,G,1:1,,
+G5,G5 · Grün · Farbe zu Weiß 1:5,G5 · Green · Colour to white 1:5,fwpf,paint,Anstrich auf Karton,,grün,,,G,1:5,,
+G10,G10 · Grün · Farbe zu Weiß 1:10,G10 · Green · Colour to white 1:10,fwpf,paint,Anstrich auf Karton,,grün,,,G,1:10,,
+G20,G20 · Grün · Farbe zu Weiß 1:20,G20 · Green · Colour to white 1:20,fwpf,paint,Anstrich auf Karton,,grün,,,G,1:20,,
+G40,G40 · Grün · Farbe zu Weiß 1:40,G40 · Green · Colour to white 1:40,fwpf,paint,Anstrich auf Karton,,grün,,,G,1:40,,
+R,R · Rot · unvermischt,R · Red · undiluted,fwpf,paint,Anstrich auf Karton,,rot,,,R,pure,,
+R1,R1 · Rot · Farbe zu Weiß 1:1,R1 · Red · Colour to white 1:1,fwpf,paint,Anstrich auf Karton,,rot,,,R,1:1,,
+R5,R5 · Rot · Farbe zu Weiß 1:5,R5 · Red · Colour to white 1:5,fwpf,paint,Anstrich auf Karton,,rot,,,R,1:5,,
+R10,R10 · Rot · Farbe zu Weiß 1:10,R10 · Red · Colour to white 1:10,fwpf,paint,Anstrich auf Karton,,rot,,,R,1:10,,
+R20,R20 · Rot · Farbe zu Weiß 1:20,R20 · Red · Colour to white 1:20,fwpf,paint,Anstrich auf Karton,,rot,,,R,1:20,,
+R40,R40 · Rot · Farbe zu Weiß 1:40,R40 · Red · Colour to white 1:40,fwpf,paint,Anstrich auf Karton,,rot,,,R,1:40,,
+B,B · Blau · unvermischt,B · Blue · undiluted,fwpf,paint,Anstrich auf Karton,,blau,,,B,pure,,
+B1,B1 · Blau · Farbe zu Weiß 1:1,B1 · Blue · Colour to white 1:1,fwpf,paint,Anstrich auf Karton,,blau,,,B,1:1,,
+B5,B5 · Blau · Farbe zu Weiß 1:5,B5 · Blue · Colour to white 1:5,fwpf,paint,Anstrich auf Karton,,blau,,,B,1:5,,
+B10,B10 · Blau · Farbe zu Weiß 1:10,B10 · Blue · Colour to white 1:10,fwpf,paint,Anstrich auf Karton,,blau,,,B,1:10,,
+B20,B20 · Blau · Farbe zu Weiß 1:20,B20 · Blue · Colour to white 1:20,fwpf,paint,Anstrich auf Karton,,blau,,,B,1:20,,
+B40,B40 · Blau · Farbe zu Weiß 1:40,B40 · Blue · Colour to white 1:40,fwpf,paint,Anstrich auf Karton,,blau,,,B,1:40,,

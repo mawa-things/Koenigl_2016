@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+type: dataset
+title: "Licht und Gesundheit. Planungsbeispiel einer Pflegewohngemeinschaft"
+authors:
+  - family-names: Königl
+    given-names: Christina
+    affiliation: "Hochschule Rosenheim, Fakultät Innenarchitektur"
+message: >-
+  Bitte die Bachelorthesis und bei Verwendung der Farbversuche auch die
+  Studienarbeit zitieren. CC BY 4.0 gilt für die eigenen Beiträge von
+  Christina Königl, soweit sie die Rechte einräumen kann. Fremdinhalte
+  sind ausgenommen. Siehe DRITTINHALTE.md.
+license: CC-BY-4.0
+repository: "https://github.com/mawa-things/Koenigl_2016"
+abstract: >-
+  Spektrale Reflexionsgrade von Innenausbaumaterialien, NCS-Farbmustern
+  und Testanstrichen sowie getrennte Messungen des Lichts im Raummodell.
+  Die Sammlung umfasst die Bachelorthesis und die zugehörige
+  Prüfungsstudienarbeit im Fach Licht am Modell.
+keywords:
+  - Lichtplanung
+  - Innenarchitektur
+  - spektraler Reflexionsgrad
+  - Modellmessungen
+preferred-citation:
+  type: thesis
+  thesis-type: Bachelorthesis
+  authors:
+    - family-names: Königl
+      given-names: Christina
+  title: "Licht und Gesundheit. Planungsbeispiel einer Pflegewohngemeinschaft"
+  year: 2016
+  institution:
+    name: Hochschule Rosenheim
+    city: Rosenheim
+    country: DE
+  department: Fakultät Innenarchitektur
+  languages: [de]
+  notes: >-
+    Sommersemester 2016. Erstprüfer Prof. Mathias Wambsganß.
+    Zweitprüferin Prof. Ulrike Förschler.
+references:
+  - type: unpublished
+    authors:
+      - family-names: Königl
+        given-names: Christina
+    title: "Veränderung des Lichtspektrums durch farbige Oberflächen"
+    year: 2016
+    institution:
+      name: Hochschule Rosenheim
+      city: Rosenheim
+      country: DE
+    department: Fakultät Innenarchitektur
+    languages: [de]
+    notes: "Prüfungsstudienarbeit Licht am Modell, Wintersemester 2015/16. Prof. Mathias Wambsganß."

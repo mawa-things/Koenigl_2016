@@ -1,0 +1,10 @@
+* text=auto
+*.csv text eol=lf
+*.md text eol=lf
+*.R text eol=lf
+*.cff text eol=lf
+LICENSE text eol=lf
+*.spc binary
+*.pdf binary
+*.xlsx binary
+*.png binary
