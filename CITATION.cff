@@ -1,13 +1,17 @@
 cff-version: 1.2.0
 type: dataset
 title: "Licht und Gesundheit. Planungsbeispiel einer Pflegewohngemeinschaft"
+version: "v1.0.0"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25279954"
 authors:
   - family-names: Königl
     given-names: Christina
     affiliation: "Technische Hochschule Rosenheim, Fakultät Innenarchitektur"
 message: >-
   Bitte die Bachelorthesis und bei Verwendung der Farbversuche auch die
-  Studienarbeit zitieren. CC BY 4.0 gilt für die eigenen Beiträge von
+  Studienarbeit zitieren. Bei Verwendung der Messdaten bitte auch die DOI
+  der verwendeten Version angeben. CC BY 4.0 gilt für die eigenen Beiträge von
   Christina Königl, soweit sie die Rechte einräumen kann. Fremdinhalte
   sind ausgenommen. Siehe DRITTINHALTE.md.
 license: CC-BY-4.0

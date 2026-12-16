@@ -3,6 +3,8 @@
 
 **Christina Königl · Technische Hochschule Rosenheim · Fakultät Innenarchitektur · 2016**
 
+[GitHub-Release v1.0.0](https://github.com/mawa-things/Koenigl_2016/releases/tag/v1.0.0) · [Zenodo-DOI 10.5281/zenodo.25279954](https://doi.org/10.5281/zenodo.25279954)
+
 Wie verändern Böden, Möbel und Wandfarben das Licht, das am Auge ankommt? Christina Königl untersuchte diese Frage in einem Raummodell und nutzte die Ergebnisse für die Licht- und Farbplanung einer Pflegewohngemeinschaft. Diese Sammlung verbindet ihre Bachelorthesis mit der vorausgehenden Studienarbeit *Licht am Modell*.
 
 ## Messdaten
@@ -41,7 +43,11 @@ Königl, Christina (2016). *Veränderung des Lichtspektrums durch farbige Oberfl
 
 Die Zitierangaben verwenden den heutigen Hochschulnamen. Die Arbeiten von 2016 entstanden vor der Umbenennung am 1. Oktober 2018. [Hochschulchronik](https://www.th-rosenheim.de/die-hochschule/ueber-uns/100-jahre-technische-hochschule-rosenheim/die-geschichte-der-th-rosenheim-im-ueberblick)
 
-Bei einzelnen Messungen bitte auch den Proben- oder Messcode und den verwendeten Git-Stand nennen. [Maschinenlesbare Zitierangaben](CITATION.cff)
+Für die Messdaten bitte zusätzlich die archivierte Version der Sammlung zitieren.
+
+Königl, Christina (2026). *Licht und Gesundheit. Planungsbeispiel einer Pflegewohngemeinschaft* (Version v1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25279954](https://doi.org/10.5281/zenodo.25279954)
+
+Bei einzelnen Messungen bitte auch den Proben- oder Messcode nennen. Wer einen anderen Git-Stand verwendet, gibt zusätzlich den Commit an. [Versionsübergreifende DOI](https://doi.org/10.5281/zenodo.25279953) · [Maschinenlesbare Zitierangaben](CITATION.cff)
 
 Für Christina Königls eigene Texte, Messdaten, Diagramme, Fotos und Entwürfe gilt [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), soweit sie die Rechte einräumen kann. Bei der Nachnutzung bitte Christina Königl, die jeweilige Arbeit und die Quelle nennen, auf die Lizenz verweisen und Änderungen kennzeichnen.
 
